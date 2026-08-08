@@ -8,3 +8,7 @@ vibrant
 phone number
 address
 your number
+
+payment option
+send money
+receive money
