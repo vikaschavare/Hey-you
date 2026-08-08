@@ -4,3 +4,7 @@ emoji
 type option
 colors
 vibrant
+
+phone number
+address
+your number
